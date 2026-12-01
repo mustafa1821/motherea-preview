@@ -12,11 +12,12 @@ window.MOTHEREA = {
   ],
   products: [
     {
-      slug: "mosaic-table-lamp", collection: "turkish-mosaic-lamps", title: "Mosaic Glass Table Lamp", price: 85,
-      description: "A handmade Turkish mosaic table lamp. Each piece of glass is set by hand, so no two lamps are exactly alike. Includes bulb and cord.",
-      details: ["Approx. 14 in tall", "Hand-cut glass and metal frame", "E12 bulb included", "Wipe clean with a dry cloth"],
-      options: { name: "Color", values: [{ label: "Turquoise", swatch: "#3a9ca6" }, { label: "Ruby", swatch: "#a8323e" }, { label: "Amber", swatch: "#c98a2e" }, { label: "Multicolor", swatch: "linear-gradient(135deg,#3a9ca6,#c98a2e,#a8323e)" }] },
-      photos: 4, stock: 6
+      slug: "mosaic-table-lamp", collection: "turkish-mosaic-lamps", title: "Mosaic Swan-Neck Table Lamp", price: 85,
+      description: "A handmade Turkish mosaic lamp on a twisted bronze swan-neck stand. Each piece of glass is set by hand, so the star pattern glows a little differently on every lamp — and casts soft colored light across the room.",
+      details: ["Approx. 16 in tall", "Hand-cut glass globe, bronze-finish metal stand", "E12 bulb and cord included", "Wipe clean with a dry cloth"],
+      options: { name: "Color", values: [{ label: "Blue", swatch: "#2f62c8" }, { label: "Turquoise", swatch: "#3a9ca6" }, { label: "Ruby", swatch: "#a8323e" }, { label: "Amber", swatch: "#c98a2e" }] },
+      images: ["assets/products/mosaic-table-lamp-1.jpg", "assets/products/mosaic-table-lamp-2.jpg"],
+      photos: 2, stock: 6
     },
     {
       slug: "mosaic-hanging-lamp", collection: "turkish-mosaic-lamps", title: "Mosaic Hanging Pendant Lamp", price: 120,
@@ -34,17 +35,19 @@ window.MOTHEREA = {
     },
     {
       slug: "rose-bouquet-blanket", collection: "crochet-bouquet-blankets", title: "Rose Bouquet Crochet Blanket", price: 140,
-      description: "A hand-crocheted baby blanket with a bouquet of roses gathered in the center. Made to be kept and passed down.",
-      details: ["Approx. 30 × 36 in", "Soft acrylic-cotton yarn", "Machine wash cold, lay flat to dry", "Made to order — ships in 1–2 weeks"],
-      options: { name: "Color", values: [{ label: "Blush", swatch: "#efc9cc" }, { label: "Ivory", swatch: "#f4efe4" }, { label: "Sage", swatch: "#b9c6ad" }] },
-      photos: 4, stock: 4
+      description: "A soft ivory blanket edged with hand-crocheted roses on a green vine. Gather it up and tie the satin ribbon and it becomes a bouquet that never wilts — open it and it's a cozy throw to keep.",
+      details: ["Round, approx. 40 in across", "Soft acrylic-cotton yarn", "Gold satin ribbon included", "Machine wash cold, lay flat to dry", "Made to order — ships in 1–2 weeks"],
+      options: { name: "Rose color", values: [{ label: "Red", swatch: "#c0222c" }, { label: "Blush", swatch: "#efc9cc" }, { label: "Yellow", swatch: "#f2b632" }] },
+      images: ["assets/products/rose-bouquet-blanket-2.jpg", "assets/products/rose-bouquet-blanket-1.jpg", "assets/products/rose-bouquet-blanket-3.jpg"],
+      photos: 3, stock: 4
     },
     {
-      slug: "wildflower-bouquet-blanket", collection: "crochet-bouquet-blankets", title: "Wildflower Bouquet Blanket", price: 150,
-      description: "A mix of crocheted wildflowers tied with a ribbon bow — bright, cheerful and soft.",
-      details: ["Approx. 30 × 36 in", "Soft acrylic-cotton yarn", "Machine wash cold, lay flat to dry"],
+      slug: "sunflower-bouquet-blanket", collection: "crochet-bouquet-blankets", title: "Sunflower Bouquet Blanket", price: 150,
+      description: "Bright crocheted sunflowers along a green-and-ivory blanket, gathered into a bouquet you can hold — then unfold to wrap up in. A cheerful gift that lasts.",
+      details: ["Soft acrylic-cotton yarn", "Machine wash cold, lay flat to dry", "Made to order — ships in 1–2 weeks"],
       options: { name: "Style", values: [{ label: "Baby size" }, { label: "Throw size" }] },
-      photos: 3, stock: 2
+      images: ["assets/products/sunflower-bouquet-blanket-1.jpg"],
+      photos: 1, stock: 2
     },
     {
       slug: "lavender-bouquet-blanket", collection: "crochet-bouquet-blankets", title: "Lavender Bouquet Blanket", price: 140,
@@ -52,6 +55,14 @@ window.MOTHEREA = {
       details: ["Approx. 30 × 36 in", "Soft acrylic-cotton yarn"],
       options: { name: "Color", values: [{ label: "Lavender", swatch: "#c9b8dd" }, { label: "Ivory", swatch: "#f4efe4" }] },
       photos: 2, stock: 0
+    },
+    {
+      slug: "crochet-flower-basket", collection: "decorative-gifts", title: "Crochet Flower Basket", price: 30,
+      description: "A little woven basket filled with hand-crocheted blooms and a sunflower, tied with a “Best Wishes” bow. Flowers that stay fresh forever — sweet for a teacher, a friend, or a new mom.",
+      details: ["Approx. 7 in tall", "Woven wood basket", "Crocheted yarn flowers with faux greenery"],
+      options: { name: "Color", values: [{ label: "Red", swatch: "#c62a2a" }, { label: "Purple", swatch: "#9b7cc4" }, { label: "Blue", swatch: "#6f9fe0" }, { label: "Pink", swatch: "#f08fb8" }, { label: "Green", swatch: "#8fbf6a" }] },
+      images: ["assets/products/crochet-flower-basket-1.jpg"],
+      photos: 1, stock: 10
     },
     {
       slug: "keepsake-heart-ornament", collection: "decorative-gifts", title: "Keepsake Heart Ornament", price: 18,
@@ -67,12 +78,5 @@ window.MOTHEREA = {
       options: null,
       photos: 3, stock: 5
     },
-    {
-      slug: "crochet-flower-set", collection: "decorative-gifts", title: "Crochet Flower Stems, Set of 3", price: 30,
-      description: "Three crocheted flower stems that never wilt — sweet in a vase or tucked into a gift.",
-      details: ["Approx. 12 in stems", "Wire-supported"],
-      options: { name: "Style", values: [{ label: "Roses" }, { label: "Tulips" }, { label: "Mixed" }] },
-      photos: 2, stock: 9
-    }
   ]
 };

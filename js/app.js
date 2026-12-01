@@ -167,7 +167,8 @@
         const p = S.products.find((x) => x.collection === c.slug);
         return `<a class="tile" href="shop.html?c=${c.slug}">${photo(p, 0, false)}<div class="tile-label"><span>${esc(c.title)}</span><small>Shop now</small></div></a>`;
       }).join("");
-      $("#featured").innerHTML = S.collections.map((c) => S.products.find((p) => p.collection === c.slug && p.stock > 0)).concat(S.products.filter((p) => p.stock > 0).slice(-1)).map(card).join("");
+      // In-stock pieces, ones with photos first.
+      $("#featured").innerHTML = S.products.filter((p) => p.stock > 0).sort((a, b) => !!b.images - !!a.images).slice(0, 4).map(card).join("");
     },
     shop() {
       const params = new URLSearchParams(location.search);
@@ -253,7 +254,7 @@
       const orders = [
         { no: "1004", date: "Nov 24, 2026", status: "Processing", lines: [["rose-bouquet-blanket", "Blush", 1]], ship: 0 },
         { no: "1003", date: "Nov 12, 2026", status: "Shipped", tracking: "9400 1000 0000 0000 0000 00", lines: [["mosaic-table-lamp", "Amber", 1], ["mosaic-candle-holder", "Turquoise", 2]], ship: 0 },
-        { no: "1001", date: "Oct 2, 2026", status: "Delivered", lines: [["keepsake-heart-ornament", "Blush", 2], ["crochet-flower-set", "Roses", 1]], ship: 8 },
+        { no: "1001", date: "Oct 2, 2026", status: "Delivered", lines: [["keepsake-heart-ornament", "Blush", 2], ["crochet-flower-basket", "Pink", 1]], ship: 8 },
       ].map((o) => { const sub = o.lines.reduce((n, [s, , q]) => n + P(s).price * q, 0); const tax = Math.round(sub * 0.0725 * 100) / 100; return { ...o, sub, tax, total: sub + tax + o.ship }; });
       const steps = ["Ordered", "Processing", "Shipped", "Delivered"];
 
